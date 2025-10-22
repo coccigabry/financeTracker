@@ -1,0 +1,3 @@
+Django==5.2.6
+# Optional for running tests (Django test runner works without pytest):
+# pytest-django==4.5.2

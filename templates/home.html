@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Finance App{% endblock %}
+{% block content %}
+  <div class="container py-4">
+    <h1>Welcome to the Finance App</h1>
+    <p>This is a simple personal finance tracker. To access your dashboard you need to log in.</p>
+    <p>
+      <a class="btn btn-primary" href="{% url 'login' %}">Login</a>
+      <a class="btn btn-secondary" href="{% url 'register' %}">Register</a>
+    </p>
+  </div>
+{% endblock %}
